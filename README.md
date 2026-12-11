@@ -25,7 +25,6 @@ I am particularly interested in:
 ### Connect With Me
 <table>
 <tr>
-
 <td align="center" style="padding:15px;border:1px solid #30363d;">
     <a href="https://instagram.com/akshitsutharr" target="_blank">
       <img src="https://skillicons.dev/icons?i=instagram" height="40" />
